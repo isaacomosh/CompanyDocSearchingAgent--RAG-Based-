@@ -1,2 +1,2 @@
 ﻿# CompanyDocSearchingAgent--RAG-Based-
-This is a RAG based app that can help go through companys docs and retrieve 
+This is a RAG based app that can help go through companys docs and retrieve relevant information
